@@ -1,0 +1,2 @@
+gcc -o reconstruct_file reconstruct_file.c
+./reconstruct_file handout
